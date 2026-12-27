@@ -1,0 +1,48 @@
+# Generates the snake and pac-man contribution graphs used in the profile README.
+# Put this file in the mkatfi/mkatfi repository at .github/workflows/contribution-games.yml
+# Verify the action names and versions against each project's README before first run.
+
+name: Contribution Games
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # once a day
+  workflow_dispatch:       # allows a manual run from the Actions tab
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate snake SVG (light and dark)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: mkatfi
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  pacman:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate pac-man contribution graph
+        uses: abozanona/pacman-contribution-graph@v1
+        with:
+          github_user_name: mkatfi
+          output_path: dist
+          branch: pacman
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
