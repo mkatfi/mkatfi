@@ -6,7 +6,7 @@
 
 🌐 [**Portfolio**](https://marouane-katfi.vercel.app) &nbsp;·&nbsp; 💼 [**LinkedIn**](https://linkedin.com/in/marouane-katfi-61363921b) &nbsp;·&nbsp; 📫 [**Email**](mailto:marouane.katfi00@gmail.com)
 
-
+[![Banner](https://raw.githubusercontent.com/mkatfi/configuration-VM/main/mar-one-image-back.png)](https://marouane-katfi.vercel.app)
 [![mkatfi's 42 stats](https://badge.mediaplus.ma/levi/mkatfi)](https://github.com/oakoudad/badge42)
 </div>
 
