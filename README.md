@@ -6,20 +6,8 @@
 
 🌐 [**Portfolio**](https://marouane-katfi.vercel.app) &nbsp;·&nbsp; 💼 [**LinkedIn**](https://linkedin.com/in/marouane-katfi-61363921b) &nbsp;·&nbsp; 📫 [**Email**](mailto:marouane.katfi00@gmail.com)
 
-<br>
-
-<img width="100%" alt="Banner" src="https://github.com/mkatfi/configuration-VM/blob/main/mar-one-image-back.png">
-
-<br>
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,html,css,react,nextjs,tailwind,nodejs,python,docker,nginx,linux,bash,git,github,figma,postman" />
-</a>
-
-<br>
 
 [![mkatfi's 42 stats](https://badge.mediaplus.ma/levi/mkatfi)](https://github.com/oakoudad/badge42)
-
 </div>
 
 ---
@@ -36,7 +24,7 @@ I'm currently open to a **six-month software engineering internship (PFE)**, whe
 
 ## 💼 Experience
 
-### **Software Developer Intern · UM6P, Ben Guerir** *(2025 – 2026)*
+### **Full Stack Developer Intern · UM6P, Ben Guerir** *(2025 – 2026)*
 Designed and deployed a pharmaceutical stock management system for a healthcare center, replacing paper-based processes with a centralized digital platform.
 
 - 🎨 Built responsive interfaces with **React, TypeScript, Shadcn UI, and Zustand**
@@ -74,28 +62,56 @@ A real-time ping-pong web application in **JavaScript**, with smooth animations 
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills & Technologies
 
-**Languages**
-`C` `C++` `JavaScript (ES6+)` `TypeScript` `Python` `PHP` `HTML5` `CSS3`
+<p align="center">
+  <strong>Programming Languages</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,html,css" alt="Programming Languages">
+</p>
 
-**Frontend**
-`React` `Next.js` `React Native` `Tailwind CSS` `Zustand` `Three.js` `Responsive Design`
+<p align="center">
+  <strong>Frontend Development</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,sass,less,bootstrap,vite" alt="Frontend Technologies">
+  <br>
+  <img src="https://skillicons.dev/icons?i=redux" alt="Redux">
+  <br>
+  <sub>Shadcn UI · Zustand · Responsive Design · UI/UX</sub>
+</p>
 
-**Backend & APIs**
-`Spring Boot` `Node.js` `Express.js` `NestJS` `REST APIs` `Laravel`
+<p align="center">
+  <strong>Backend Development & APIs</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,spring" alt="Backend Technologies">
+  <br>
+  <sub>Spring Boot · REST APIs · API Integration · JWT</sub>
+</p>
 
-**Databases**
-`PostgreSQL` `MySQL` `MongoDB` `Redis` `Relational Design` `Migrations`
+<p align="center">
+  <strong>Databases</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb" alt="Database Technologies">
+  <br>
+  <sub>SQL · Relational Database Design · Database Migrations </sub>
+</p>
 
-**Auth & Security**
-`Keycloak` `OAuth 2.0` `OpenID Connect` `JWT` `RBAC` `Cookies`
+<p align="center">
+  <strong>DevOps & Infrastructure</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,linux,bash,vim" alt="DevOps Technologies">
+  <br>
+  <sub>Docker Compose · CI/CD Basics · Linux Administration</sub>
+</p>
 
-**DevOps & Tools**
-`Linux` `Bash` `Docker` `Docker Compose` `Kubernetes` `Nginx` `CI/CD Basics` `Git` `GitHub` `Postman` `Figma` `VS Code`
+<p align="center">
+  <strong>Development Tools</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=git,github,npm,vscode,postman,idea" alt="Development Tools">
+  <br>
+  <sub>Cursor · AI Coding Assistants · Prompt Engineering</sub>
+</p>
 
-**AI-Assisted Development**
-`AI coding assistants` `Prompt engineering` `Debugging` `Code exploration`
+<p align="center">
+  <strong>Design & Productivity</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=ai,pr,figma&theme=light" alt="Design Tools">
+  <br>
+  <sub>UI/UX Prototyping · Microsoft Word · Excel · PowerPoint</sub>
+</p>
 
 ---
 
@@ -128,6 +144,30 @@ A real-time ping-pong web application in **JavaScript**, with smooth animations 
 - 🎨 **Design:** UI/UX prototyping in Figma, with a focus on interfaces that feel as good as they work.
 - 🤝 **Team player:** Peer-to-peer learning, collaboration, and clear communication with stakeholders.
 - 💬 **Favorite quote:** *"If at first you don't succeed, try, try, try again."*
+
+---
+
+## 🎮 Contribution Games
+
+<div align="center">
+
+**🐍 Snake eating my contributions**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mkatfi/mkatfi/output/github-snake-dark.svg">
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/mkatfi/mkatfi/output/github-snake.svg">
+</picture>
+
+<br><br>
+
+**👾 Pac-Man eating my contributions**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mkatfi/mkatfi/pacman/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/mkatfi/mkatfi/pacman/pacman-contribution-graph.svg">
+</picture>
+
+</div>
 
 ---
 
