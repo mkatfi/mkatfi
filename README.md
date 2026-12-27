@@ -1,76 +1,142 @@
+<div align="center">
+
 # 👋 Hi, I'm Marouane Katfi
 
-🌐 [**Portfolio Website**](https://marouane-katfi.vercel.app)
-💼 [**LinkedIn**](https://linkedin.com/in/marouane-katfi-61363921b)
-📫 **Email:** marouane.katfi96@gmail.com
+### Software Developer · Web Applications · Systems Programming
 
----
+🌐 [**Portfolio**](https://marouane-katfi.vercel.app) &nbsp;·&nbsp; 💼 [**LinkedIn**](https://linkedin.com/in/marouane-katfi-61363921b) &nbsp;·&nbsp; 📫 [**Email**](mailto:marouane.katfi00@gmail.com)
 
-<div align="center" style="background-color: #251C31 !important; color: white; padding: 20px; border-radius: 10px;">
-  <img width="100%" alt="Hello World" src="https://github.com/mkatfi/configuration-VM/blob/main/mar-one-image-back.png">
+<br>
 
-  <br>
+<img width="100%" alt="Banner" src="https://github.com/mkatfi/configuration-VM/blob/main/mar-one-image-back.png">
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,js,html,css,sass,less,bootstrap,react,nextjs,nodejs,python,docker,tailwind,styledcomponents,nginx,bash,linux,figma,npm,aiscript,discord,git,github,pr" />
-  </a>
-</p>
+<br>
 
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,html,css,react,nextjs,tailwind,nodejs,python,docker,nginx,linux,bash,git,github,figma,postman" />
+</a>
+
+<br>
 
 [![mkatfi's 42 stats](https://badge.mediaplus.ma/levi/mkatfi)](https://github.com/oakoudad/badge42)
 
+</div>
+
+---
+
+## 🚀 About Me
+
+I'm a **Software Developer** who builds reliable software across the stack, from **system-level programming in C and C++** to modern web applications with **React, Next.js, and TypeScript**, backed by **Spring Boot** and **PostgreSQL**. I enjoy understanding how things work under the hood and turning that knowledge into clean, maintainable products.
+
+My foundation comes from the **1337 School** (42 Network) at Mohammed VI Polytechnic University, where I learned to solve problems independently and collaborate effectively on projects. I bring that same approach to every codebase: clear design, careful testing, and deployments that run reliably in **Docker**.
+
+I'm currently open to a **six-month software engineering internship (PFE)**, where I can contribute to a team building impactful software.
+
+---
+
+## 💼 Experience
+
+### **Software Developer Intern · UM6P, Ben Guerir** *(2025 – 2026)*
+Designed and deployed a pharmaceutical stock management system for a healthcare center, replacing paper-based processes with a centralized digital platform.
+
+- 🎨 Built responsive interfaces with **React, TypeScript, Shadcn UI, and Zustand**
+- ⚙️ Developed **RESTful APIs** with **Java and Spring Boot** for stock entries, withdrawals, and consumption history
+- 🔐 Integrated **Keycloak** for secure authentication and **role-based access control** using OAuth 2.0 and OpenID Connect
+- 🗄️ Designed **PostgreSQL** schemas for stock tracking and audit history
+- 🐳 Containerized services with **Docker Compose** and deployed behind an **Nginx** reverse proxy
+- 🤝 Worked through requirements analysis, implementation, testing, and deployment with stakeholders
+
+---
+
+## 🌟 Featured Projects
+
+### 📦 **InventoryWeb**
+A full inventory system for products, categories, suppliers, users, and stock transactions, with clear separation between frontend and backend.
+`React` · `TypeScript` · `Spring Boot` · `PostgreSQL` · `Docker`
+
+### 🎵 **Music-Room**
+A collaborative music platform. I contributed the mobile and frontend screens and the state management layer, integrating existing APIs.
+`React Native` · `Expo` · `TypeScript` · `Zustand`
+
+### 🌿 **Leaffliction**
+A plant-leaf disease classifier, covering dataset analysis, image augmentation and balancing, and image-processing pipelines.
+`Python` · `Computer Vision`
+
+### 💻 **IRC Server**
+A fully functional IRC server built from scratch in **C++** following **RFC 2812**, covering socket programming, multi-client handling, parsing, and protocol design.
+`C++` · `TCP Sockets` · `RFC 2812`
+
+### 🔧 **Inception**
+A system administration project that virtualizes a multi-service stack with **Docker** inside a custom virtual machine.
+
+### 🎮 **ft_transcendence**
+A real-time ping-pong web application in **JavaScript**, with smooth animations and live gameplay.
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+`C` `C++` `JavaScript (ES6+)` `TypeScript` `Python` `PHP` `HTML5` `CSS3`
+
+**Frontend**
+`React` `Next.js` `React Native` `Tailwind CSS` `Zustand` `Three.js` `Responsive Design`
+
+**Backend & APIs**
+`Spring Boot` `Node.js` `Express.js` `NestJS` `REST APIs` `Laravel`
+
+**Databases**
+`PostgreSQL` `MySQL` `MongoDB` `Redis` `Relational Design` `Migrations`
+
+**Auth & Security**
+`Keycloak` `OAuth 2.0` `OpenID Connect` `JWT` `RBAC` `Cookies`
+
+**DevOps & Tools**
+`Linux` `Bash` `Docker` `Docker Compose` `Kubernetes` `Nginx` `CI/CD Basics` `Git` `GitHub` `Postman` `Figma` `VS Code`
+
+**AI-Assisted Development**
+`AI coding assistants` `Prompt engineering` `Debugging` `Code exploration`
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mkatfi&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mkatfi&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)
 
 </div>
 
-## 🚀 **About Me**
+---
 
-I'm a forward-thinking **Software Developer** with expertise in **system-level programming (C/C++)** and modern web technologies like **JavaScript, React, and TailwindCSS**. I specialize in creating responsive, user-centered applications and have a passion for **UI/UX design** and **audiovisual content creation**.  
+## 🎓 Education
 
-My journey at the **1337 School**, part of the prestigious **42 Network**, has refined my **problem-solving**, **collaboration**, and **creativity** skills. I enjoy tackling challenges and delivering impactful solutions in a team-oriented environment.  
+- 🎓 **1337 Coding School · Mohammed VI Polytechnic University (UM6P)** *(2022 – Present)*
+  Computer Science program (42 Network). Project-based, peer-to-peer learning focused on independent problem-solving and collaborative development.
+- 🎬 **OFPPT, Institut Spécialisé de Technologie Appliquée** *(2021 – 2022)*
+  Diploma in Audiovisual Reporting & Video Production.
+- 🖥️ **Centre Social, Benguerir** *(2021 – 2022)*
+  Diploma in Office Automation (Microsoft 365).
 
 ---
 
-## 📚 **Education**
+## ✨ Beyond Code
 
-- 🎓 **1337 School of Computer Science** – Mohammed VI Polytechnic University (2022 - Present)  
-  - Advanced programming, peer-to-peer learning, and project-based problem-solving.
-
-- 🎓 **Bachelor’s in Arabic Private Law** – Cadi Ayyad University, Marrakech (2016 - 2019)  
-  - Focused on legal and political sciences.
-
----
-
-## 🌟 **Key Projects**
-
-### **🔧 Inception**
-- Virtualized a system administration project using **Docker** to manage various images in a custom virtual machine.
-
-### **💻 IRC Project**
-- Built an **IRC server** from scratch in **C++**, adhering to **RFC 2812 specifications**. Fully compatible with existing IRC clients.
-
-### **🎮 Ft_Transcendance**
-- Developed a ping-pong game web application using **JavaScript** with real-time gameplay and smooth animations.
+- 🎥 **Creative side:** Video production and editing, from filming and lighting to sound and post-production.
+- 🎨 **Design:** UI/UX prototyping in Figma, with a focus on interfaces that feel as good as they work.
+- 🤝 **Team player:** Peer-to-peer learning, collaboration, and clear communication with stakeholders.
+- 💬 **Favorite quote:** *"If at first you don't succeed, try, try, try again."*
 
 ---
 
-### 🛠️ Technical Skills
+## 📫 Let's Connect!
 
-- **Languages:** C, C++, JavaScript, Python, HTML, CSS  
-- **Frameworks/Libraries:** React.js, Next.js, TailwindCSS, Bootstrap, Styled-Components, Sass, Less  
-- **Tools:** Docker/Docker Compose, Git/GitHub, NPM, Figma, Bash, Nginx , Microsoft Excel, Word, PowerPoint  
-- **Soft Skills:** Problem-solving, Team spirit, Responsive Web Design  
-- **Additional Expertise:** Video Editing/Montage  
----
+I'm always open to collaboration, opportunities, and conversations about software engineering, systems, and design. Let's build something great together! 🚀
 
-## ✨ **Fun Facts**
-
-- 💬 **Favorite Quote:** "If at first you don’t succeed, try, try, try again."  
-- 🎥 **Creative Side:** Experienced in video editing and audiovisual content creation.  
-- 🤝 **Team Player:** Enjoys working collaboratively on impactful projects.  
-
----
-
-## 📫 **Let’s Connect!**
-
-Feel free to reach out for collaboration, opportunities, or just to chat about technology and design. Let's create something amazing together! 🚀
+<p align="center">
+  <a href="mailto:marouane.katfi00@gmail.com"><img src="https://img.shields.io/badge/Email-1F6FEB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://marouane-katfi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/marouane-katfi-61363921b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
