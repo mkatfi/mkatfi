@@ -1,208 +1,214 @@
- <div align="center">
+<div align="center">
 
-# 👋 Hi, I'm Marouane Katfi
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://prettygit.com/api/card?type=scene&username=mkatfi&theme=sticker-dark&variant=ink&v=12" />
+<img src="https://prettygit.com/api/card?type=scene&username=mkatfi&theme=sticker&variant=ink&v=12" alt="Hero scene" width="100%" /></picture></p>
 
-### Software Developer | Web Applications | Systems Programming
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=720&lines=Software+Developer+%7C+1337+Coding+School+(42+Network);C+%2F+C%2B%2B+%C2%B7+React+%C2%B7+Next.js+%C2%B7+TypeScript;Spring+Boot+%C2%B7+PostgreSQL+%C2%B7+Docker+%C2%B7+Keycloak;Open+to+a+6-month+Software+Engineering+Internship+(PFE)" alt="Typing SVG" />
+</a>
 
-Building reliable software, from low-level systems to modern web applications.
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://marouane-katfi.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=00E5FF)](https://marouane-katfi.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/marouane-katfi-61363921b)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marouane.katfi00@gmail.com)
-
-<br />
-
-[![Banner](https://raw.githubusercontent.com/mkatfi/configuration-VM/main/mar-one-image-back.png)](https://marouane-katfi.vercel.app)
-
-[![42 Stats](https://badge.mediaplus.ma/levi/mkatfi)](https://github.com/oakoudad/badge42)
+[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marouane.katfi00@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-0E7490?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mk_barados/)
+[![Profile views](https://komarev.com/ghpvc/?username=mkatfi&style=for-the-badge&color=00E5FF&labelColor=0d1117)](https://github.com/mkatfi)
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00E5FF,100:0d1117&height=2" width="100%" />
 
 ## 🚀 About Me
 
-I'm a **Software Developer** who builds reliable software across the stack, from **system-level programming in C and C++** to modern web applications with **React, Next.js, and TypeScript**, backed by **Spring Boot** and **PostgreSQL**.
-
-I enjoy understanding how things work under the hood and turning that knowledge into clean, maintainable products.
-
-My foundation comes from **1337 School (42 Network)** at Mohammed VI Polytechnic University, where I developed independent problem-solving skills and learned to collaborate effectively on technical projects.
-
-I'm currently open to a **six-month software engineering internship (PFE)** where I can contribute to a team building impactful software.
-
----
-
-## 💼 Professional Experience
-
-### Full Stack Developer Intern · UM6P, Ben Guerir
-
-**2025 – 2026**
-
-Designed and deployed a pharmaceutical stock management system for a healthcare center, replacing paper-based processes with a centralized digital platform.
-
-- 🎨 **Frontend:** Built responsive interfaces using React, TypeScript, Shadcn UI, and Zustand.
-- ⚙️ **Backend:** Developed RESTful APIs with Java and Spring Boot for stock entries, withdrawals, and consumption history.
-- 🔐 **Authentication:** Integrated Keycloak with OAuth 2.0, OpenID Connect, and role-based access control.
-- 🗄️ **Database:** Designed PostgreSQL schemas for stock tracking and audit history.
-- 🐳 **Infrastructure:** Containerized services using Docker Compose and deployed behind an Nginx reverse proxy.
-- 🤝 **Collaboration:** Participated in requirements analysis, implementation, testing, and deployment with stakeholders.
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Technologies |
-|:---|:---|:---|
-| 📦 **[InventoryWeb](https://github.com/mkatfi/inventoryWeb)** | Full-stack inventory management system for products, categories, suppliers, users, and stock transactions, with separate frontend and backend architecture. | `React` `TypeScript` `Spring Boot` `PostgreSQL` `Docker` |
-| 🎵 **[Music-Room](https://github.com/mkatfi/Music-Room)** | Collaborative music platform. Contributed to mobile and frontend screens, state management, and integration with existing APIs. | `React Native` `Expo` `TypeScript` `Zustand` |
-| 🌿 **[Leaffliction](https://github.com/mkatfi/Leaffliction)** | Plant-leaf disease classification project involving dataset analysis, image augmentation, balancing, and image processing. | `Python` `Computer Vision` |
-| 💻 **[IRC Server](https://github.com/mkatfi/ft_irc)** | IRC server built from scratch in C++, following RFC 2812, with socket programming, multi-client handling, message parsing, and protocol design. | `C++` `TCP Sockets` `RFC 2812` |
-| 🔧 **[Inception](https://github.com/mkatfi/Inception)** | System administration project focused on virtualizing and managing a multi-service infrastructure using Docker in a virtual machine. | `Docker` `Docker Compose` `Linux` |
-| 🎮 **[ft_transcendence](https://github.com/mkatfi/ft_transcendence)** | Real-time multiplayer ping-pong web application featuring live gameplay and smooth animations. | `JavaScript` `Web Development` `Real-Time Communication` |
-
----
-
-## 🛠️ Technical Skills & Technologies
-
-<table>
-  <tr>
-    <td align="center" width="190"><strong>Programming Languages</strong></td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Frontend Development</strong></td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,threejs,sass,less,bootstrap,vite,redux" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Backend Development</strong></td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,spring" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Databases</strong></td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>DevOps & Infrastructure</strong></td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,linux,bash,vim" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Development Tools</strong></td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=git,github,npm,vscode,postman,idea" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Design & Creative Tools</strong></td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=ai,pr,figma&theme=light" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Authentication & Security</strong></td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white" />
-      <img src="https://img.shields.io/badge/OAuth_2.0-3C3C3D?style=for-the-badge&logo=auth0&logoColor=white" />
-      <img src="https://img.shields.io/badge/OpenID_Connect-F78C40?style=for-the-badge&logo=openid&logoColor=white" />
-      <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-      <img src="https://img.shields.io/badge/RBAC-555555?style=for-the-badge" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Office & Productivity</strong></td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" />
-      <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-      <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>AI-Assisted Development</strong></td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/AI_Assistants-412991?style=for-the-badge&logo=openai&logoColor=white" />
-      <img src="https://img.shields.io/badge/Prompt_Engineering-6366F1?style=for-the-badge" />
-    </td>
-  </tr>
-</table>
-
----
-
-## 📊 GitHub Statistics
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mkatfi&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkatfi&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+<img src="./assets/about-card.svg" alt="Marouane Katfi — animated profile card" width="100%" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:ff6b00,100:0d1117&height=2" width="100%" />
+
+## 💼 Experience
+
+<table>
+<tr>
+<td>
+
+### Full Stack Developer Intern
+**UM6P, Ben Guerir** · `2025 – 2026`
+
+Designed and deployed a **pharmaceutical stock management system** for a healthcare center, replacing paper-based processes with a centralized digital platform.
+
+- 🎨 **Frontend:** Responsive interfaces with React, TypeScript, Shadcn UI, and Zustand
+- ⚙️ **Backend:** RESTful APIs with Java and Spring Boot for stock entries, withdrawals, and consumption history
+- 🔐 **Auth:** Keycloak with OAuth 2.0, OpenID Connect, and role-based access control
+- 🗄️ **Database:** PostgreSQL schemas for stock tracking and audit history
+- 🐳 **Infrastructure:** Docker Compose containers deployed behind an Nginx reverse proxy
+- 🤝 Took part in requirements analysis, implementation, testing, and deployment with stakeholders
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00E5FF,100:0d1117&height=2" width="100%" />
+
+## 🛠️ Technical Skills & Stack
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+**💻 Languages**
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts" alt="Languages"/>
+
+</td>
+<td align="center" width="50%">
+
+**⚙️ Backend**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,spring" alt="Backend"/>
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+**🎨 Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,threejs,sass,less,bootstrap,vite,redux" alt="Frontend"/>
+
+</td>
+<td align="center">
+
+**🗄️ Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb" alt="Databases"/>
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+**🐳 DevOps & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,linux,bash,vim" alt="DevOps"/>
+
+</td>
+<td align="center">
+
+**🧰 Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,npm,vscode,postman,idea,figma,pr,ai" alt="Tools"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+
+**🔐 Auth & Security**
+
+<img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white" alt="Keycloak"/>
+<img src="https://img.shields.io/badge/OAuth_2.0-3C3C3D?style=for-the-badge&logo=auth0&logoColor=white" alt="OAuth 2.0"/>
+<img src="https://img.shields.io/badge/OpenID_Connect-F78C40?style=for-the-badge&logo=openid&logoColor=white" alt="OpenID Connect"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+<img src="https://img.shields.io/badge/RBAC-00E5FF?style=for-the-badge&labelColor=0d1117" alt="RBAC"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:ff6b00,100:0d1117&height=2" width="100%" />
+
+## 🚀 Featured Projects
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=mkatfi&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118603335%3Fu%3Dd968e1969e21af5421427d8905652ba675b4fbcb%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=mkatfi&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118603335%3Fu%3Dd968e1969e21af5421427d8905652ba675b4fbcb%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of MK/Barados's projects" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=mkatfi&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=mkatfi&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
+
+| Project | Description | Stack |
+|:---|:---|:---|
+| 📦 **[InventoryWeb](https://github.com/mkatfi/inventoryWeb)** | Full-stack inventory system: products, categories, suppliers, users, and stock transactions. | `React` `TypeScript` `Spring Boot` `PostgreSQL` `Docker` |
+| 🎵 **[Music-Room](https://github.com/mkatfi/Music-Room)** | Collaborative music platform with mobile and frontend screens, state management, and API integration. | `React Native` `Expo` `TypeScript` `Zustand` |
+| 🌿 **[Leaffliction](https://github.com/mkatfi/Leaffliction)** | Plant-leaf disease classification: dataset analysis, image augmentation, balancing, and processing. | `Python` `Computer Vision` |
+| 💻 **[ft_irc](https://github.com/mkatfi/ft_irc)** | IRC server built from scratch in C++ following **RFC 2812**: sockets, multi-client handling, message parsing. | `C++` `TCP Sockets` `RFC 2812` |
+| 🔧 **[Inception](https://github.com/mkatfi/Inception)** | Virtualized multi-service infrastructure with Docker inside a VM. | `Docker` `Docker Compose` `Linux` |
+| 🎮 **[ft_transcendence](https://github.com/mkatfi/ft_transcendence)** | Real-time multiplayer ping-pong web app with live gameplay and smooth animations. | `JavaScript` `WebSockets` `Real-Time` |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00E5FF,100:0d1117&height=2" width="100%" />
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=mkatfi&theme=dark&hide_border=true&ring=00E5FF&fire=ff6b00&currStreakLabel=00E5FF" height="165" alt="GitHub Streak"/>
+
+<br/>
+
+<img src="https://github-readme-stats.shion.dev/api?username=mkatfi&theme=dark&hide_border=true&include_all_commits=false&count_private=true&title_color=00E5FF&icon_color=ff6b00" height="165" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=mkatfi&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact&title_color=00E5FF" height="165" alt="Top Languages"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:ff6b00,100:0d1117&height=2" width="100%" />
+
+## 🎮 Contribution Arcade
+
+<div align="center">
+
+**🐍 Snake eating my contributions**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mkatfi/mkatfi/output/github-snake-dark.svg"/>
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/mkatfi/mkatfi/output/github-snake.svg"/>
+</picture>
+
+**👾 Pac-Man eating my contributions**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mkatfi/mkatfi/pacman/pacman-contribution-graph-dark.svg"/>
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/mkatfi/mkatfi/pacman/pacman-contribution-graph.svg"/>
+</picture>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00E5FF,100:0d1117&height=2" width="100%" />
 
 ## 🎓 Education
 
-- 🎓 **1337 Coding School · Mohammed VI Polytechnic University (UM6P)**  
-  *2022 – Present*  
-  Computer Science program (42 Network). Project-based, peer-to-peer learning focused on independent problem-solving and collaborative development.
-
-- 🎬 **Institut Spécialisé de Technologie Appliquée, Benguerir**  
-  *2021 – 2022*  
+- 🎓 **1337 Coding School · Mohammed VI Polytechnic University (UM6P)** · `2022 – Present`
+  Computer Science (42 Network). Project-based, peer-to-peer learning focused on independent problem-solving and collaborative development.
+- 🎬 **Institut Spécialisé de Technologie Appliquée, Benguerir** · `2021 – 2022`
   Certificate in Audiovisual Reporting & Video Production.
-
----
 
 ## ✨ Beyond Code
 
-- 🎥 **Creative Side:** Video production and editing, from filming and lighting to sound and post-production.
-- 🎨 **Design:** UI/UX prototyping in Figma, with a focus on interfaces that feel as good as they work.
-- 🤝 **Teamwork:** Peer-to-peer learning, collaboration, and clear communication with stakeholders.
-- 💬 **Favorite Quote:** *"If at first you don't succeed, try, try, try again."*
+- 🎥 **Creative:** Video production and editing: filming, lighting, sound, and post-production
+- 🎨 **Design:** UI/UX prototyping in Figma, building interfaces that look as good as they work
+- 🤝 **Teamwork:** Peer-to-peer learning, collaboration, and clear communication with stakeholders
+
+> *"If at first you don't succeed, try, try, try again."*
 
 ---
 
-## 🎮 Contribution Games
-
 <div align="center">
 
-### 🐍 Snake Eating My Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mkatfi/mkatfi/output/github-snake-dark.svg">
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/mkatfi/mkatfi/output/github-snake.svg">
-</picture>
-
-<br /><br />
-
-### 👾 Pac-Man Eating My Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mkatfi/mkatfi/pacman/pacman-contribution-graph-dark.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/mkatfi/mkatfi/pacman/pacman-contribution-graph.svg">
-</picture>
-
-</div>
-
----
-
-## 📫 Let's Connect!
-
-I'm always open to collaboration, opportunities, and conversations about software engineering, systems, and design.
-
-**Let's build something great together!** 🚀
-
-<div align="center">
+### Let's build something great together! 🚀
 
 [![Email](https://img.shields.io/badge/Email-1F6FEB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marouane.katfi00@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://marouane-katfi.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=00E5FF)](https://marouane-katfi.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/marouane-katfi-61363921b)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003a4d,100:00E5FF&height=110&section=footer" width="100%" alt="footer"/>
 
 </div>
